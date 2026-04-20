@@ -2,8 +2,10 @@
 __pycache__/
 *.pyc
 .DS_Store
-results/plots/*.png
+OMOplots/*.png
 EOFcat > README.md << 'EOF'
+
+.vscode/
 # space-gnc
 
 Week 1: Clohessy–Wiltshire (Hill) relative motion simulator in Python.
