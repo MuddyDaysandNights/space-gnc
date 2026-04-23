@@ -2,22 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
-OMOplots/*.png
-EOFcat > README.md << 'EOF'
-
 .vscode/
-# space-gnc
-
-Week 1: Clohessy–Wiltshire (Hill) relative motion simulator in Python.
-Includes CW dynamics, RK4 integrator, and plots.
-
-## Setup
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-## Run
-python src/run_cw_demo.py
-EOFcat > src/smoke_test.py << 'EOF'
-import numpy as np
-print("ok", np.__version__)
+OMOplots/*.png
+attitude_gnc_results/
