@@ -43,5 +43,6 @@ def lqr_K(A:np.ndarray,B:np.ndarray,Q:np.ndarray,R:np.ndarray) -> np.ndarray:
 def con_CW_deriv(t:float,X:np.ndarray,n:float,K:np.ndarray) -> np.ndarray:
     A,B= states(n)
     u= -K @ X
+    print(u)
     Xd= A @ X + B @ u
     return Xd
